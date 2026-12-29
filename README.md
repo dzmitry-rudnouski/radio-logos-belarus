@@ -19,7 +19,7 @@ Belarus radio station logos (160x120) for use in following car media systems MIB
 | Europa_Plus | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Europa_Plus.png) | [BLR_20200331.zip](https://updateportal.skoda-auto.com/Download/RadioLogos/BLR_20200331.zip) |
 | Gomelskaya_Haradzkoye_Radio | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Gomelskaya_Haradzkoye_Radio.png) | [phonostar.de](https://www.phonostar.de/images/auto_created/Gomelskaya_Haradzkoye_Radio184x184.png) |
 | Gorod_FM_97.7 | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Gorod_FM_97.7.png) | [gorodfm.by](https://gorodfm.by/upload/medialibrary/31f/g6u69jdst25vajh2dvw1becps26twho3.png) |
-| Hit_Radio_100.4 | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Hit_Radio_100.4.png) | [hitfm.ru](https://hitfm.ru/logo.svg) |
+| Hit_Radio_100.4 | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Hit_Radio_100.4.png) | [BLR_20200331.zip](https://updateportal.skoda-auto.com/Download/RadioLogos/BLR_20200331.zip) |
 | Humor_FM | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Humor_FM.png) | [humorfm.by](https://humorfm.by/assets/i/hdr-logo.png) |
 | Kanal_Kultura | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Kanal_Kultura.png) | [BLR_20200331.zip](https://updateportal.skoda-auto.com/Download/RadioLogos/BLR_20200331.zip) |
 | Legendy_FM | ![](https://raw.githubusercontent.com/dzmitry-rudnouski/radio-logos-belarus/main/Legendy_FM.png) | [legendy.by](https://legendy.by/themes/maintheme/images/head_logo.svg) |
